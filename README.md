@@ -46,11 +46,6 @@ Práctica de sistemas operativos en tiempo real que muestra cómo crear y admini
 | Cátodo del LED B | — | Riel GND de la protoboard |
 | GND (Arduino) | — | Riel GND de la protoboard |
 
-
-```markdown
-![Diagrama de conexiones](/docs/circuito.png)
-```
-
 ## Software necesario
 
 - [Arduino IDE](https://www.arduino.cc/en/software)
