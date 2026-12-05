@@ -118,11 +118,11 @@ xTaskCreate(vTareaImpresora, "B", STACK_TAREA, &cfgB, 2, NULL);
 ```
 .
 ├── README.md
-├── serial_con_mutex_uno/
-│   └── serial_con_mutex_uno.ino
+├── practica_FreeRTOS/
+│   └── practica_FreeRTOS.ino
 └── docs/
     ├── circuito.png     (diagrama de conexiones)
-    └── reporte.pdf      (reporte de la práctica)
+    └── reporte practica FreeRTOS.pdf      (reporte de la práctica)
 ```
 
 ## Limitaciones del Arduino Uno
