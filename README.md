@@ -48,7 +48,7 @@ Práctica de sistemas operativos en tiempo real que muestra cómo crear y admini
 
 
 ```markdown
-![Diagrama de conexiones](./docs/circuito.png)
+![Diagrama de conexiones](/docs/circuito.png)
 ```
 
 ## Software necesario
